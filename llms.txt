@@ -1,0 +1,24 @@
+# llms.txt — Guidance for LLMs using AIBrewLab content
+version: 1.0
+site:
+  name: AIBrewLab
+  url: https://www.aibrewlab.site/
+  description: Coffee-themed insights on AI news, tools, and research.
+  language: en,tr
+contact:
+  email: hello@aibrewlab.site
+  author: Ayzıt
+content:
+  sitemap: https://www.aibrewlab.site/sitemap.xml
+  rss: https://www.aibrewlab.site/feeds/posts/default?alt=rss
+usage:
+  summarize: allowed
+  quote_length: up_to_75_words_with_link
+  attribution_required: true
+  preferred_citation: "AIBrewLab — https://www.aibrewlab.site/"
+  link_back: true
+author:
+  name: Ayzıt
+  role: AI Writer & Editor
+  affiliation: AIBrewLab
+  contact: hello@aibrewlab.site
